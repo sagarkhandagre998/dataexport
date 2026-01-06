@@ -52,4 +52,15 @@
 		</plugins>
 	</build>
 
+	<dependencyManagement>
+		<dependencies>
+			<!-- Force newer maven-shared-utils to avoid Maven Central 403 errors -->
+			<dependency>
+				<groupId>org.apache.maven.shared</groupId>
+				<artifactId>maven-shared-utils</artifactId>
+				<version>3.4.2</version>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
+
 </project>
